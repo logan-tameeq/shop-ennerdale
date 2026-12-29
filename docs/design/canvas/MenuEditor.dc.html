@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Menu and prices</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0;background:#fff}*{scrollbar-width:thin;scrollbar-color:#C7C7CC transparent}*{scrollbar-width:thin;scrollbar-color:#C7C7CC transparent}a{color:#000}a:hover{color:#5C5C62}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #0A7D3E;outline-offset:2px}
+input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;width:100%;height:44px;margin:0;cursor:ew-resize}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:#C7C7CC}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:#C7C7CC}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-11px;border-radius:50%;background:#000;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#000;border:3px solid #fff}
+</style>
+</helmet>
+<div style="font-family: Geist, -apple-system, 'Helvetica Neue', sans-serif; color: #000000; background: #FFFFFF; min-height: 740px"><header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 14px clamp(16px, 4vw, 48px)"><span style="display: flex; align-items: center; gap: 9px; font-size: 18px; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap"><svg aria-hidden="true" width="22" height="28" viewBox="0 0 22 28"><path d="M11 0a11 11 0 0 0-11 11c0 8 11 17 11 17s11-9 11-17A11 11 0 0 0 11 0z" fill="#000"/><path d="M11 6a5 5 0 1 0 0 10a5 5 0 1 0 0-10z" fill="#fff"/></svg>Shop Ennerdale</span><a href="Main.dc.html" style="display: grid; place-items: center; min-height: 44px; font-size: 15px; font-weight: 500">Back to the directory</a></header>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 64px; padding: 24px clamp(16px, 4vw, 48px) 48px"><main style="flex: 2 1 560px; min-width: 0"><h1 style="margin: 0 0 8px; font-size: clamp(32px, 3.6vw, 44px); line-height: 1.05; font-weight: 600; letter-spacing: -0.045em">Menu and prices</h1><p style="margin: 0 0 22px; font-size: 17px; color: #5C5C62">Example Kitchen</p>
+<div role="group" aria-label="How to add your menu" style="display: inline-flex; padding: 3px; border-radius: 13px; background: #F0F0F2; margin-bottom: 24px"><sc-for list="{{modes}}" as="v" hint-placeholder-count="2"><button type="button" onClick="{{v.go}}" aria-pressed="{{v.on}}" style="height: 44px; padding: 0 18px; border: 0; border-radius: 10px; background: {{v.bg}}; font-size: 15px; font-weight: 500">{{v.n}}</button></sc-for></div>
+<sc-if value="{{typing}}" hint-placeholder-val="{{ true }}"><div><sc-for list="{{groups}}" as="g" hint-placeholder-count="3"><section style="margin-bottom: 24px"><input aria-label="Section name" value="{{g.n}}" onChange="{{g.set}}" style="box-sizing: border-box; width: 100%; height: 44px; padding: 0; border: 0; border-bottom: 2px solid #000000; background: transparent; font-size: 20px; font-weight: 600; letter-spacing: -0.02em"><sc-for list="{{g.items}}" as="x" hint-placeholder-count="2"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #EDEDF0"><input aria-label="Item name" placeholder="Item name" value="{{x.n}}" onChange="{{x.setN}}" style="box-sizing: border-box; height: 44px; padding: 0 12px; border: 1px solid #A9A9AF; border-radius: 9px; background: #FFFFFF; font-size: 15px; flex: 1.3 1 150px; min-width: 0; font-weight: 500"><input aria-label="What is in it" placeholder="What is in it" value="{{x.d}}" onChange="{{x.setD}}" style="box-sizing: border-box; height: 44px; padding: 0 12px; border: 1px solid #A9A9AF; border-radius: 9px; background: #FFFFFF; font-size: 15px; flex: 2 1 190px; min-width: 0"><span style="position: relative; flex: 0 0 96px"><span aria-hidden="true" style="position: absolute; left: 12px; top: 11px; font-size: 15px; color: #5C5C62">R</span><input aria-label="Price in rand" inputmode="decimal" value="{{x.p}}" onChange="{{x.setP}}" style="box-sizing: border-box; height: 44px; padding: 0 12px; border: 1px solid #A9A9AF; border-radius: 9px; background: #FFFFFF; font-size: 15px; width: 100%; padding-left: 28px; font-variant-numeric: tabular-nums"></span><button type="button" onClick="{{x.flip}}" aria-pressed="{{x.out}}" style="flex: 0 0 104px; height: 44px; border: 0; border-radius: 9px; background: {{x.sbg}}; color: {{x.sfg}}; font-size: 14px; font-weight: 600">{{x.stock}}</button><button type="button" onClick="{{x.del}}" aria-label="Remove item" style="flex: none; width: 44px; height: 44px; border: 0; border-radius: 9px; background: #F0F0F2; font-size: 20px; line-height: 1">×</button></div></sc-for><button type="button" onClick="{{g.add}}" style="min-height: 44px; padding: 0; border: 0; background: transparent; font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px">Add an item</button></section></sc-for><button type="button" onClick="{{addGroup}}" style="min-height: 48px; padding: 0 18px; border: 0; border-radius: 12px; background: #E8E8ED; font-size: 15px; font-weight: 600">Add a section</button></div></sc-if>
+<sc-if value="{{photo}}" hint-placeholder-val="{{ false }}"><div><label style="position: relative; display: grid; place-items: center; min-height: 260px; padding: 24px; box-sizing: border-box; border: 1.5px dashed #8A8A90; border-radius: 16px; text-align: center; cursor: pointer"><input type="file" accept="image/*" aria-label="Upload a photo of your menu" onChange="{{upMenu}}" style="position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer"><span><span style="display: block; font-size: 19px; font-weight: 600">Choose a photo of your menu</span><span style="display: block; margin-top: 6px; font-size: 15px; line-height: 1.5; color: #5C5C62">Take it in daylight, flat on, with every price readable.</span></span></label><p style="margin: 14px 0 0; font-size: 15px; line-height: 1.5; color: #5C5C62; max-width: 38em">People can zoom into a photo but cannot search it. Type in your best sellers too, so you show up when someone searches for them.</p></div></sc-if>
+<div style="display: flex; align-items: center; gap: 16px; margin-top: 28px"><button type="button" onClick="{{save}}" style="min-height: 50px; padding: 0 24px; border: 0; border-radius: 12px; background: #000000; color: #FFFFFF; font-weight: 600; font-size: 16px">Save menu</button><span role="status" style="font-size: 15px; color: #0A7D3E; font-weight: 600">{{saved}}</span></div></main>
+<aside aria-label="Preview" style="flex: 1 1 320px; min-width: 0; align-self: flex-start; box-sizing: border-box; padding: 24px; border-radius: 24px; background: #F0F0F2"><h2 style="margin: 0 0 16px; font-size: 17px; font-weight: 600">What customers see</h2><div style="padding: 20px; border-radius: 18px; background: #FFFFFF"><sc-if value="{{hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{img}}" alt="Photo of the menu" style="display: block; width: 100%; border-radius: 10px; margin-bottom: 14px"></sc-if><sc-for list="{{groups}}" as="g" hint-placeholder-count="3"><h3 style="margin: 12px 0 2px; font-size: 14px; font-weight: 600; color: #5C5C62">{{g.n}}</h3><sc-for list="{{g.items}}" as="x" hint-placeholder-count="2"><div style="display: flex; justify-content: space-between; gap: 14px; padding: 9px 0; border-bottom: 1px solid #EDEDF0; color: {{x.pc}}"><span style="min-width: 0"><span style="display: block; font-size: 15px; font-weight: 500">{{x.show}}</span><span style="display: block; font-size: 13px; line-height: 1.4; color: #5C5C62">{{x.tag}}</span></span><span style="font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums">R{{x.p}}</span></div></sc-for></sc-for></div></aside></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1110}}'>
+const CATS=['Groceries','Food','Health','Hair and beauty','Hardware and home','Cars and fuel','Clothing','Banking'];
+const AREAS=['Town Road and Metropolitan Centre','Percy Street and Second Avenue','Mid-Ennerdale avenues','Olympus Road and the star streets','Extensions 8 and 9','Ennerdale South and Broad Road'];
+const DAYS=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const RAW=[
+['Shoprite Ennerdale',0,0,'Metropolitan Centre, 10 Town Road','011 211 8080',-26.4054,27.8313,'7-20*5,7-18,7-17'],
+['Boxer Superstore',0,0,'Marais Close, off Town Road','',-26.40635,27.83107,'7-20*5,7-18,7-17'],
+['Shoprite LiquorShop',0,0,'Metropolitan Centre, 10 Town Road','011 211 0432',-26.406,27.831,'9-20*5,8-18,9-15.5'],
+['Jwayelani',0,0,'Corner of Town Street','011 211 8395',-26.41418,27.83504,'7-19*6,8-19'],
+['Hyperland Ennerdale',0,0,'3400 First Avenue','061 418 6964',-26.4142,27.8352,'7-19.5*7'],
+['Don Bau Supermarket',0,3,'Poseidon Street','011 855 2565',-26.40428,27.83741,'9-20*4,9-21*2,9-15'],
+['Space Supermarket',0,2,'91 Eighth Avenue','072 199 2785',-26.41845,27.84519,'8.5-18*6,8.5-13'],
+['Dohar Supermarket',0,2,'Fourth Avenue','084 643 8634',-26.41553,27.84153,'6-21*7'],
+['Buy and Braai',0,2,'280 Fourth Avenue','011 021 5555',-26.41542,27.84818,'9-18*7'],
+['Fairdeal Supermarket',0,2,'Mid-Ennerdale','067 082 0673',-26.41732,27.84121,'7-21.5*7'],
+['Corner Supermarket',0,1,'447 Second Avenue','061 819 7334',-26.41527,27.83532,'6-22*6,7-21.5'],
+['Corner Shop',0,4,'Zirconium Street, Extension 8','074 380 8776',-26.41223,27.82177,'10-18*5,10-17,9-17'],
+['Neria Discount Supermarket',0,5,'Ennerdale South','074 522 0904',-26.43409,27.86046,''],
+['The Bridge Supermarket',0,5,'Ennerdale South','',-26.42622,27.87098,'6-20*7'],
+['Springbok Supermarket',0,5,'Broad Road','',-26.42669,27.86928,'9-16.5*6,'],
+['Mathapelo Spaza',0,5,'826 Mountain View','',-26.43196,27.86033,'7.5-19*7'],
+['Steers Ennerdale',1,0,'Shop 45, Marais Close','011 211 0708',-26.40515,27.83096,'9.5-21*4,8.5-22*2,9.5-20'],
+['KFC Ennerdale',1,0,'Marais Close, Extension 9','010 880 7721',-26.40522,27.83219,'8-20*7'],
+['The Fish & Chip Co',1,0,'7 Marais Close','011 039 4252',-26.40569,27.83093,'10-19.5*7'],
+['Akhalz Ennerdale',1,1,'Percy Street','063 500 7432',-26.41674,27.84132,'10.5-19*4,10.5-20*2,'],
+["Baro's Take Aways",1,2,'Seventh Avenue','011 855 4852',-26.41933,27.83379,''],
+['SomethingNXA',1,3,'33 Olympus Road','071 933 5843',-26.41032,27.84606,'9-20*4,10-21*2,'],
+["Tshidi's Kitchen",1,5,'222 Fourth Avenue','061 367 6680',-26.41938,27.86506,'8-20*7'],
+['Medic Dale Pharmacy',2,0,'16 Marais Close','083 726 0358',-26.40576,27.83267,'9-19*5,9-17,9-15'],
+['Ennerdale Medical Center',2,0,'Shop 10, Marais Close','011 855 5320',-26.40558,27.83069,'9-17*5,,'],
+['Ringpharm Pharmacy',2,0,'46 Allie Crescent','011 855 0779',-26.412,27.83365,'9.5-13+14-19*5,9.5-14,10-13'],
+['Chyna Town Med Pharmacy',2,1,'122 Second Avenue','079 608 6201',-26.41506,27.84077,'9-18*5,9-17,'],
+['Dr Joseph Eweto',2,3,'21 Olympus Road','011 855 1015',-26.41135,27.84636,'9-19*5,9-14,'],
+['Ennerdale Ext 9 Clinic',2,4,'110 Smith Wyk Street','011 855 4053',-26.40349,27.82928,'7.5-16*5,,'],
+['Ennerdale Ext 8 Clinic',2,4,'Extension 8','011 855 1401',-26.41686,27.8165,'8-15.5*5,,'],
+['Mid Ennerdale Clinic',2,5,'Mid-Ennerdale','011 855 5615',-26.41174,27.86222,'8-16*5,,'],
+['Fine-Town Pharmacy',2,5,'Broad Road','',-26.42649,27.86831,''],
+['The Signature Salon E',3,1,'121 Second Avenue','011 855 0759',-26.4148,27.84063,'8.5-18,8.5-18.5,8-18,8-18.5,8-19,7.5-19,8-12'],
+["Mr. Tutu's Hair and Beauty",3,1,'Percy Street','079 137 9914',-26.41419,27.84107,'8-18*6,'],
+['Kg Klippers',3,1,'43 Second Avenue','',-26.41557,27.83301,'8-18*6,'],
+['House of Beauty',3,0,'Samuel Road','062 145 7434',-26.40584,27.83119,''],
+['The Barbers Crib',3,3,'29 Aristoteles Street','065 934 9626',-26.41153,27.83889,''],
+['Limited Edition Haircuts',3,3,'54 Taurus Street','064 742 7113',-26.40255,27.83866,''],
+['Charlie Stone Barber',3,5,'Fifth Avenue','',-26.41915,27.8624,''],
+['K&K Plumbing, Electrical and Hardware',4,3,'9 Aries Street','068 155 6369',-26.41244,27.84193,'8-17*5,8-14,'],
+['Normans Paint and Hardware',4,2,'75 Sixth Avenue','011 211 1524',-26.41794,27.83525,'8-17*5,8-13,'],
+['Roof Tile Specialists',4,2,'274 First Avenue','083 543 8909',-26.41243,27.85084,'7-16,7-12.5,7-16,7-12.5,7-14,,'],
+['BJ Gas Solutions',4,4,'21 Valhala Street','083 563 1793',-26.41243,27.82938,'8-18*5,8-15,9-13'],
+['Engen Ennerdale',5,1,'149 Second Avenue','011 855 0290',-26.41429,27.84074,'0-24*7'],
+['KnK Spares',5,1,'Corner of Percy Street','081 263 8863',-26.41448,27.84068,'8-17*5,8-13.5,'],
+['J & L Auto Workx',5,1,'445 Second Avenue','083 732 0757',-26.41429,27.84187,'8-19*6,8-16'],
+["Scott's Spares",5,0,'100 Town Road','011 855 3712',-26.41071,27.83367,'9.5-18*6,9.5-14'],
+['Fondo Spares',5,3,'13 Capricorn Street','061 868 9577',-26.40978,27.84166,'7.5-17*2,,,7.5-16,,'],
+['German Toys Auto Repairs',5,5,'Campbell Road','078 205 8725',-26.43415,27.87657,'8-17*5,8.5-17,9-17'],
+['Debonairs Pizza',1,0,'Shop 45, Metropolitan Centre','011 211 0708',-26.40587,27.83096,''],
+['Cashbuild Ennerdale',4,0,'Marais Close','011 211 2618',-26.40615,27.83209,''],
+['PEP Ennerdale',6,0,'Shop 9, Metropolitan Centre','011 855 1533',-26.40593,27.83094,''],
+['Ackermans',6,0,'Shop 8C, Metropolitan Centre','010 230 0353',-26.40542,27.83124,''],
+['Jet',6,0,'Shop 3, 16 Marais Close','',-26.40501,27.83094,''],
+['Capitec Bank',7,0,'Shop 16, 5454 Marais Close','',-26.40556,27.83207,''],
+['TOPS at SPAR Ennerdale',0,0,'Town Road','011 855 0712',-26.41418,27.83522,''],
+["Scott's BP Service Station",5,0,'3 Town Road','011 855 2443',-26.41062,27.83355,''],
+['Example Kitchen',1,2,'Example listing, not a real shop','011 000 0000',-26.41905,27.8379,'9-20*4,9-22*2,10-18']];
+const MENU={'Example Kitchen':[{n:'Kotas',items:[{n:'Quarter kota',d:'Chips, polony, atchar',p:25},{n:'Full house kota',d:'Chips, russian, egg, cheese, polony',p:55}]},{n:'Plates',items:[{n:'Quarter chicken and chips',d:'Flame grilled, mild or hot',p:65},{n:'Pap and wors',d:'With chakalaka',p:60,out:true}]},{n:'Drinks',items:[{n:'Cold drink 440 ml',d:'',p:18}]}]};
+function parseH(s){if(!s)return null;const o=[];s.split(',').forEach(p=>{const q=p.split('*');const g=q[0]?q[0].split('+').map(x=>x.split('-').map(n=>Math.round(+n*60))):[];for(let i=0;i<(+q[1]||1);i++)o.push(g);});return o;}
+const LOGOS={"KFC Ennerdale": "/_blob/a3a352d519bacfc85a7d3f38a52ebf57", "The Fish & Chip Co": "/_blob/43c54e602ed75256bf7e0305a8959505", "Jwayelani": "/_blob/5914db89b65115acffe0bb10212b81eb", "PEP Ennerdale": "/_blob/c16da4a3f048efebe143288575fbfccd", "Steers Ennerdale": "/_blob/45a0bf5d80dcac17fd6d639357d6964c", "Capitec Bank": "/_blob/1a2e28980c99ff6984d57a0850d715f6", "Engen Ennerdale": "/_blob/ba79fe45c1765a767425df62a84734b8", "Ackermans": "/_blob/30552a37b15fc2b6d7333841e5256c07"};
+const DATA=RAW.map((r,i)=>({id:i,name:r[0],c:r[1],cat:CATS[r[1]],a:r[2],area:AREAS[r[2]],addr:r[3],phone:r[4],lat:r[5],lon:r[6],h:parseH(r[7])}));
+function hm(m){m=m%1440;return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');}
+function isOpen(b,d,t){return !!b.h&&b.h[d].some(s=>t>=s[0]&&t<s[1]);}
+function status(b,d,t){
+ if(!b.h)return{open:false,text:'Hours not listed',color:'#5C5C62',unk:true};
+ const s=b.h[d].find(s=>t>=s[0]&&t<s[1]);
+ if(s){if(s[0]===0&&s[1]===1440)return{open:true,text:'Open all day',color:'#0A7D3E'};
+  return s[1]-t<=60?{open:true,soon:true,text:'Closes soon, '+hm(s[1]),color:'#9A5200'}:{open:true,text:'Open until '+hm(s[1]),color:'#0A7D3E'};}
+ const l=b.h[d].find(s=>s[0]>t);if(l)return{open:false,text:'Closed, opens '+hm(l[0]),color:'#C4161C'};
+ for(let i=1;i<8;i++){const k=(d+i)%7;if(b.h[k].length)return{open:false,text:'Closed, opens '+DAYS[k].slice(0,3)+' '+hm(b.h[k][0][0]),color:'#C4161C'};}
+ return{open:false,text:'Closed',color:'#C4161C'};}
+function nowSA(){const n=new Date(Date.now()+7200000);return{day:(n.getUTCDay()+6)%7,t:n.getUTCHours()*60+Math.floor(n.getUTCMinutes()/15)*15};}
+function dist(a,b){return Math.hypot((a.lon-b.lon)*99.7,(a.lat-b.lat)*110.8);}
+const lbg=n=>n==='Jwayelani'?'#000000':'#FFFFFF';
+function deco(b,d,t){const s=status(b,d,t);const e=encodeURIComponent,logo=LOGOS[b.name]||'';const u=JSON.stringify({latitude:b.lat,longitude:b.lon,addressLine1:b.name,addressLine2:b.addr+', Ennerdale'});const m=MENU[b.name];
+ return{...b,st:s.text,sc:s.color,open:s.open,unk:!!s.unk,logo,lbg:lbg(b.name),demo:b.name==='Example Kitchen',hasLogo:!!logo,noLogo:!logo,icon:ICONS[b.c],
+ tel:'tel:'+b.phone.replace(/ /g,''),hasPhone:!!b.phone,noPhone:!b.phone,callLabel:'Call '+b.phone,phoneLabel:b.phone||'No number yet',
+ gmaps:'https://www.google.com/maps/dir/?api=1&destination='+b.lat+','+b.lon,waze:'https://waze.com/ul?ll='+b.lat+','+b.lon+'&navigate=yes',apple:'https://maps.apple.com/?daddr='+b.lat+','+b.lon+'&dirflg=d',uber:'https://m.uber.com/looking?drop%5B0%5D='+e(u),bolt:'https://bolt.eu/en/ride/',
+ menu:m?m.map(g=>({n:g.n,items:g.items.map(x=>({...x,price:'R'+x.p,pc:x.out?'#5C5C62':'#000000',tag:x.out?'Sold out today':x.d}))})):[],hasMenu:!!m,askMenu:!m&&b.c===1,
+ coord:b.lat.toFixed(5)+', '+b.lon.toFixed(5),label:b.name+', '+s.text};}
+function week(b,d){return DAYS.map((n,i)=>({n,txt:!b.h?'Not listed':!b.h[i].length?'Closed':b.h[i].map(s=>s[1]-s[0]===1440?'All day':hm(s[0])+' to '+hm(s[1])).join(', '),w:i===d?600:400,c:i===d?'#000000':'#5C5C62'}));}
+function match(b,q){return !q||(b.name+' '+b.cat+' '+b.addr+' '+b.area+' '+(MENU[b.name]||[]).map(g=>g.items.map(x=>x.n).join(' ')).join(' ')).toLowerCase().includes(q.trim().toLowerCase());}
+function project(s){const X=l=>(l-s.cx)*99.7*s.k,Y=l=>(s.cy-l)*110.8*s.k;return{X,Y};}
+function mapView(s){const z=s.k/1000,tx=(27.8455-s.cx)*99.7*s.k,ty=(s.cy+26.4165)*110.8*s.k;const f=Math.max(.55,Math.min(3.2,Math.pow(s.k/190,.62)));
+ return{tf:'translate('+tx.toFixed(1)+' '+ty.toFixed(1)+') scale('+z.toFixed(4)+')',wd:(2.6*f).toFixed(1),wc:(5*f).toFixed(1),wb:(6.5*f).toFixed(1),wa:(8.5*f).toFixed(1),cd:(2.6*f+1.6).toFixed(1),cc:(5*f+2).toFixed(1),cb:(6.5*f+2).toFixed(1),ca:(8.5*f+2).toFixed(1),...MAPD,labels:undefined};}
+function hit(b,L){return L.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]);}
+function mapItems(list,s,sel,hw,hh){const{X,Y}=project(s);const cl=[];
+ list.forEach(b=>{const x=X(b.lon),y=Y(b.lat);const c=s.k<2600&&b.id!==sel&&cl.find(c=>!c.items.some(i=>i.id===sel)&&Math.hypot(c.x-x,c.y-y)<36);if(c){const n=c.items.length;c.x=(c.x*n+x)/(n+1);c.y=(c.y*n+y)/(n+1);c.items.push(b);}else cl.push({x,y,items:[b]});});
+ const boxes=cl.map(c=>[c.x-17,c.y-17,c.x+17,c.y+17]);
+ cl.forEach(c=>{if(c.items.length>1)return;const w=c.items[0].name.length*6.7+8,bx=[c.x+18,c.y-9,c.x+18+w,c.y+9];if(bx[2]<hw&&(c.items[0].id===sel||!hit(bx,boxes))){c.lab=c.items[0].name;boxes.push(bx);}});
+ const pins=cl.filter(c=>Math.abs(c.x)<hw+40&&Math.abs(c.y)<hh+40).map(c=>{const n=c.items.length,b=c.items[0],o=c.items.filter(b=>b.open).length,u=c.items.filter(b=>b.unk).length,on=c.items.some(b=>b.id===sel);
+  return{left:'calc(50% + '+c.x.toFixed(1)+'px)',top:'calc(50% + '+c.y.toFixed(1)+'px)',one:n===1,many:n>1,n,items:c.items,lab:c.lab||'',bg:b.open?'#0A7D3E':b.unk?'#77777D':'#C4161C',bar:!b.open&&!b.unk,dot:b.unk,
+  ring:'conic-gradient(#0A7D3E '+(o/n*360)+'deg, #C4161C 0 '+((n-u)/n*360)+'deg, #A9A9AF 0)',z:on?6:n>1?4:3,size:on?'30px':'20px',mar:on?'7px':'12px',out:on?'0 0 0 3px #000000, 0 3px 10px rgba(0,0,0,.35)':'0 1px 3px rgba(0,0,0,.35)',aria:n>1?n+' places here, '+o+' open. Zoom in':b.label};});
+ const z=s.k/1000,tx=(27.8455-s.cx)*99.7*s.k,ty=(s.cy+26.4165)*110.8*s.k,roads=[];
+ for(const l of MAPD.labels){const x=l[1]*z+tx,y=l[2]*z+ty,w=l[0].length*6.2+10;if(roads.length>45)break;if(Math.abs(x)>hw-20||Math.abs(y)>hh-10||l[5]*z<w*1.25)continue;const a=l[3]*Math.PI/180,dx=Math.abs(Math.cos(a))*w/2+6,dy=Math.abs(Math.sin(a))*w/2+7,bx=[x-dx,y-dy,x+dx,y+dy];if(hit(bx,boxes))continue;boxes.push(bx);roads.push({n:l[0],left:'calc(50% + '+x.toFixed(1)+'px)',top:'calc(50% + '+y.toFixed(1)+'px)',rot:'translate(-50%,-50%) rotate('+l[3]+'deg)'});}
+ return{pins,rl:roads};}
+
+const ICONS=["M8 14h32M8 27h32M8 40h32M13 14V6h6v8M24 14V8h9v6M12 27v-7h8v7M27 27v-9h5v9M14 40v-8h5v8M25 40v-6h10v6", "M8 24h32c0 9-6 15-16 15S8 33 8 24zM17 17c0-4 4-4 4-8M27 17c0-4 4-4 4-8", "M19 8h10v11h11v10H29v11H19V29H8V19h11z", "M16 32L36 8M32 32L12 8M8 36a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M30 36a5 5 0 1 0 10 0a5 5 0 1 0 -10 0", "M9 10h22v9H9zM31 14h7v9H22v5M18 28h8v13h-8z", "M24 8v10M24 30v10M8 24h10M30 24h10M8 24a16 16 0 1 0 32 0a16 16 0 1 0 -32 0M18 24a6 6 0 1 0 12 0a6 6 0 1 0 -12 0", "M17 8l-11 7 5 8 4-2v19h18V21l4 2 5-8-11-7c-2 4-12 4-14 0z", "M7 19L24 8l17 11zM11 19v17M20 19v17M28 19v17M37 19v17M7 40h34"];
+
+
+class Component extends DCLogic {
+ constructor(p){super(p);this.state={mode:'type',img:'',saved:'',g:JSON.parse(JSON.stringify(MENU['Example Kitchen']))};}
+ ed(f){const g=JSON.parse(JSON.stringify(this.state.g));f(g);this.setState({g,saved:''});}
+ renderVals(){const s=this.state,u={file:k=>e=>{const f=e.target.files&&e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>this.setState({[k]:r.result});r.readAsDataURL(f);}};return{img:s.img,hasImg:!!s.img,upMenu:u.file('img'),typing:s.mode==='type',photo:s.mode==='photo',modes:[['type','Type it in'],['photo','Upload a photo']].map(m=>({n:m[1],on:s.mode===m[0],bg:s.mode===m[0]?'#FFFFFF':'transparent',go:()=>this.setState({mode:m[0]})})),
+ groups:s.g.map((g,i)=>({n:g.n,set:e=>{const v=e.target.value;this.ed(G=>{G[i].n=v;});},add:()=>this.ed(G=>{G[i].items.push({n:'',d:'',p:''});}),items:g.items.map((x,j)=>({...x,out:!!x.out,show:x.n||'New item',tag:x.out?'Sold out today':x.d,pc:x.out?'#5C5C62':'#000000',stock:x.out?'Sold out':'In stock',sbg:x.out?'#FBE3E4':'#E1F1E7',sfg:x.out?'#A81017':'#0A6B35',
+  setN:e=>{const v=e.target.value;this.ed(G=>{G[i].items[j].n=v;});},setD:e=>{const v=e.target.value;this.ed(G=>{G[i].items[j].d=v;});},setP:e=>{const v=e.target.value.replace(/[^0-9.]/g,'');this.ed(G=>{G[i].items[j].p=v;});},flip:()=>this.ed(G=>{G[i].items[j].out=!x.out;}),del:()=>this.ed(G=>{G[i].items.splice(j,1);})}))})),
+ addGroup:()=>this.ed(G=>{G.push({n:'New section',items:[{n:'',d:'',p:''}]});}),save:()=>this.setState({saved:'Menu saved'}),saved:s.saved};}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-29T07:58:56Z"
+ },
+ "title": "Shop Ennerdale directory mock designs",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Directory, map view",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Hours.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 1400,
+   "title": "Directory, opening hours view",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "ShopPage.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Shop open, get there",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Phone.dc.html": {
+   "x": 0,
+   "y": 2000,
+   "w": 390,
+   "h": 844,
+   "title": "Phone, list",
+   "is_interactive": true
+  },
+  "PhoneMap.dc.html": {
+   "x": 470,
+   "y": 2000,
+   "w": 390,
+   "h": 844,
+   "title": "Phone, map",
+   "is_interactive": true
+  },
+  "PhoneShop.dc.html": {
+   "x": 940,
+   "y": 2000,
+   "w": 390,
+   "h": 844,
+   "title": "Phone, shop and menu",
+   "is_interactive": true
+  },
+  "PhoneGo.dc.html": {
+   "x": 1410,
+   "y": 2000,
+   "w": 390,
+   "h": 844,
+   "title": "Phone, get there",
+   "is_interactive": true
+  },
+  "ListBusiness.dc.html": {
+   "x": 0,
+   "y": 3444,
+   "w": 1280,
+   "h": 740,
+   "title": "List your business",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "MenuEditor.dc.html": {
+   "x": 1360,
+   "y": 3444,
+   "w": 1280,
+   "h": 1110,
+   "title": "Menu and prices",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Admin.dc.html": {
+   "x": 0,
+   "y": 5154,
+   "w": 1440,
+   "h": 880,
+   "title": "Admin, overview",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "AdminListings.dc.html": {
+   "x": 1520,
+   "y": 5154,
+   "w": 1440,
+   "h": 1000,
+   "title": "Admin, edit a listing",
+   "expand": "fill",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Hours.dc.html",
+  "ShopPage.dc.html",
+  "Phone.dc.html",
+  "PhoneMap.dc.html",
+  "PhoneShop.dc.html",
+  "PhoneGo.dc.html",
+  "ListBusiness.dc.html",
+  "MenuEditor.dc.html",
+  "Admin.dc.html",
+  "AdminListings.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -300,
+   "text": "The directory",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "t2": {
+   "x": 0,
+   "y": 1700,
+   "text": "On a phone",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "t3": {
+   "x": 0,
+   "y": 3144,
+   "text": "For shop owners",
+   "kind": "title1",
+   "maxW": 2600
+  },
+  "t4": {
+   "x": 0,
+   "y": 4854,
+   "text": "Admin panel",
+   "kind": "title1",
+   "maxW": 2900
+  }
+ },
+ "designSystems": []
+}

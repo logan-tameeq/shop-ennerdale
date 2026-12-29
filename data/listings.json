@@ -1,0 +1,2335 @@
+[
+  {
+    "name": "Shoprite Ennerdale",
+    "category": "Groceries",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Metropolitan Centre, 10 Town Road",
+    "phone": "011 211 8080",
+    "latitude": -26.4054,
+    "longitude": 27.8313,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Boxer Superstore",
+    "category": "Groceries",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Marais Close, off Town Road",
+    "phone": null,
+    "latitude": -26.40635,
+    "longitude": 27.83107,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Shoprite LiquorShop",
+    "category": "Groceries",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Metropolitan Centre, 10 Town Road",
+    "phone": "011 211 0432",
+    "latitude": -26.406,
+    "longitude": 27.831,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "15:30"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Jwayelani",
+    "category": "Groceries",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Corner of Town Street",
+    "phone": "011 211 8395",
+    "latitude": -26.41418,
+    "longitude": 27.83504,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Hyperland Ennerdale",
+    "category": "Groceries",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "3400 First Avenue",
+    "phone": "061 418 6964",
+    "latitude": -26.4142,
+    "longitude": 27.8352,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "19:30"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "19:30"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "19:30"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "19:30"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "19:30"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "19:30"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "19:30"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Don Bau Supermarket",
+    "category": "Groceries",
+    "area": "Olympus Road and the star streets",
+    "address": "Poseidon Street",
+    "phone": "011 855 2565",
+    "latitude": -26.40428,
+    "longitude": 27.83741,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Space Supermarket",
+    "category": "Groceries",
+    "area": "Mid-Ennerdale avenues",
+    "address": "91 Eighth Avenue",
+    "phone": "072 199 2785",
+    "latitude": -26.41845,
+    "longitude": 27.84519,
+    "hours": {
+      "mon": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:30",
+          "13:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Dohar Supermarket",
+    "category": "Groceries",
+    "area": "Mid-Ennerdale avenues",
+    "address": "Fourth Avenue",
+    "phone": "084 643 8634",
+    "latitude": -26.41553,
+    "longitude": 27.84153,
+    "hours": {
+      "mon": [
+        [
+          "06:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "06:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "06:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "06:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "06:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "06:00",
+          "21:00"
+        ]
+      ],
+      "sun": [
+        [
+          "06:00",
+          "21:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Buy and Braai",
+    "category": "Groceries",
+    "area": "Mid-Ennerdale avenues",
+    "address": "280 Fourth Avenue",
+    "phone": "011 021 5555",
+    "latitude": -26.41542,
+    "longitude": 27.84818,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Fairdeal Supermarket",
+    "category": "Groceries",
+    "area": "Mid-Ennerdale avenues",
+    "address": "Mid-Ennerdale",
+    "phone": "067 082 0673",
+    "latitude": -26.41732,
+    "longitude": 27.84121,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "21:30"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "21:30"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "21:30"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "21:30"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "21:30"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "21:30"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "21:30"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Corner Supermarket",
+    "category": "Groceries",
+    "area": "Percy Street and Second Avenue",
+    "address": "447 Second Avenue",
+    "phone": "061 819 7334",
+    "latitude": -26.41527,
+    "longitude": 27.83532,
+    "hours": {
+      "mon": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "21:30"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Corner Shop",
+    "category": "Groceries",
+    "area": "Extensions 8 and 9",
+    "address": "Zirconium Street, Extension 8",
+    "phone": "074 380 8776",
+    "latitude": -26.41223,
+    "longitude": 27.82177,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Neria Discount Supermarket",
+    "category": "Groceries",
+    "area": "Ennerdale South and Broad Road",
+    "address": "Ennerdale South",
+    "phone": "074 522 0904",
+    "latitude": -26.43409,
+    "longitude": 27.86046,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "The Bridge Supermarket",
+    "category": "Groceries",
+    "area": "Ennerdale South and Broad Road",
+    "address": "Ennerdale South",
+    "phone": null,
+    "latitude": -26.42622,
+    "longitude": 27.87098,
+    "hours": {
+      "mon": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "sun": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Springbok Supermarket",
+    "category": "Groceries",
+    "area": "Ennerdale South and Broad Road",
+    "address": "Broad Road",
+    "phone": null,
+    "latitude": -26.42669,
+    "longitude": 27.86928,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Mathapelo Spaza",
+    "category": "Groceries",
+    "area": "Ennerdale South and Broad Road",
+    "address": "826 Mountain View",
+    "phone": null,
+    "latitude": -26.43196,
+    "longitude": 27.86033,
+    "hours": {
+      "mon": [
+        [
+          "07:30",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:30",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:30",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:30",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:30",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:30",
+          "19:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:30",
+          "19:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Steers Ennerdale",
+    "category": "Food",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Shop 45, Marais Close",
+    "phone": "011 211 0708",
+    "latitude": -26.40515,
+    "longitude": 27.83096,
+    "hours": {
+      "mon": [
+        [
+          "09:30",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:30",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:30",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:30",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:30",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:30",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:30",
+          "20:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "KFC Ennerdale",
+    "category": "Food",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Marais Close, Extension 9",
+    "phone": "010 880 7721",
+    "latitude": -26.40522,
+    "longitude": 27.83219,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "The Fish & Chip Co",
+    "category": "Food",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "7 Marais Close",
+    "phone": "011 039 4252",
+    "latitude": -26.40569,
+    "longitude": 27.83093,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Akhalz Ennerdale",
+    "category": "Food",
+    "area": "Percy Street and Second Avenue",
+    "address": "Percy Street",
+    "phone": "063 500 7432",
+    "latitude": -26.41674,
+    "longitude": 27.84132,
+    "hours": {
+      "mon": [
+        [
+          "10:30",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:30",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:30",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:30",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Baro's Take Aways",
+    "category": "Food",
+    "area": "Mid-Ennerdale avenues",
+    "address": "Seventh Avenue",
+    "phone": "011 855 4852",
+    "latitude": -26.41933,
+    "longitude": 27.83379,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "SomethingNXA",
+    "category": "Food",
+    "area": "Olympus Road and the star streets",
+    "address": "33 Olympus Road",
+    "phone": "071 933 5843",
+    "latitude": -26.41032,
+    "longitude": 27.84606,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Tshidi's Kitchen",
+    "category": "Food",
+    "area": "Ennerdale South and Broad Road",
+    "address": "222 Fourth Avenue",
+    "phone": "061 367 6680",
+    "latitude": -26.41938,
+    "longitude": 27.86506,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Medic Dale Pharmacy",
+    "category": "Health",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "16 Marais Close",
+    "phone": "083 726 0358",
+    "latitude": -26.40576,
+    "longitude": 27.83267,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Ennerdale Medical Center",
+    "category": "Health",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Shop 10, Marais Close",
+    "phone": "011 855 5320",
+    "latitude": -26.40558,
+    "longitude": 27.83069,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "sat": [],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Ringpharm Pharmacy",
+    "category": "Health",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "46 Allie Crescent",
+    "phone": "011 855 0779",
+    "latitude": -26.412,
+    "longitude": 27.83365,
+    "hours": {
+      "mon": [
+        [
+          "09:30",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:30",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:30",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:30",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:30",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:30",
+          "14:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "13:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Chyna Town Med Pharmacy",
+    "category": "Health",
+    "area": "Percy Street and Second Avenue",
+    "address": "122 Second Avenue",
+    "phone": "079 608 6201",
+    "latitude": -26.41506,
+    "longitude": 27.84077,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Dr Joseph Eweto",
+    "category": "Health",
+    "area": "Olympus Road and the star streets",
+    "address": "21 Olympus Road",
+    "phone": "011 855 1015",
+    "latitude": -26.41135,
+    "longitude": 27.84636,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "14:00"
+        ]
+      ],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Ennerdale Ext 9 Clinic",
+    "category": "Health",
+    "area": "Extensions 8 and 9",
+    "address": "110 Smith Wyk Street",
+    "phone": "011 855 4053",
+    "latitude": -26.40349,
+    "longitude": 27.82928,
+    "hours": {
+      "mon": [
+        [
+          "07:30",
+          "16:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:30",
+          "16:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:30",
+          "16:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:30",
+          "16:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:30",
+          "16:00"
+        ]
+      ],
+      "sat": [],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Ennerdale Ext 8 Clinic",
+    "category": "Health",
+    "area": "Extensions 8 and 9",
+    "address": "Extension 8",
+    "phone": "011 855 1401",
+    "latitude": -26.41686,
+    "longitude": 27.8165,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "15:30"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "15:30"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "15:30"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "15:30"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "15:30"
+        ]
+      ],
+      "sat": [],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Mid Ennerdale Clinic",
+    "category": "Health",
+    "area": "Ennerdale South and Broad Road",
+    "address": "Mid-Ennerdale",
+    "phone": "011 855 5615",
+    "latitude": -26.41174,
+    "longitude": 27.86222,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "sat": [],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Fine-Town Pharmacy",
+    "category": "Health",
+    "area": "Ennerdale South and Broad Road",
+    "address": "Broad Road",
+    "phone": null,
+    "latitude": -26.42649,
+    "longitude": 27.86831,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "The Signature Salon E",
+    "category": "Hair and beauty",
+    "area": "Percy Street and Second Avenue",
+    "address": "121 Second Avenue",
+    "phone": "011 855 0759",
+    "latitude": -26.4148,
+    "longitude": 27.84063,
+    "hours": {
+      "mon": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:30",
+          "18:30"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "18:30"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:30",
+          "19:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Mr. Tutu's Hair and Beauty",
+    "category": "Hair and beauty",
+    "area": "Percy Street and Second Avenue",
+    "address": "Percy Street",
+    "phone": "079 137 9914",
+    "latitude": -26.41419,
+    "longitude": 27.84107,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Kg Klippers",
+    "category": "Hair and beauty",
+    "area": "Percy Street and Second Avenue",
+    "address": "43 Second Avenue",
+    "phone": null,
+    "latitude": -26.41557,
+    "longitude": 27.83301,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "House of Beauty",
+    "category": "Hair and beauty",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Samuel Road",
+    "phone": "062 145 7434",
+    "latitude": -26.40584,
+    "longitude": 27.83119,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "The Barbers Crib",
+    "category": "Hair and beauty",
+    "area": "Olympus Road and the star streets",
+    "address": "29 Aristoteles Street",
+    "phone": "065 934 9626",
+    "latitude": -26.41153,
+    "longitude": 27.83889,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "Limited Edition Haircuts",
+    "category": "Hair and beauty",
+    "area": "Olympus Road and the star streets",
+    "address": "54 Taurus Street",
+    "phone": "064 742 7113",
+    "latitude": -26.40255,
+    "longitude": 27.83866,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "Charlie Stone Barber",
+    "category": "Hair and beauty",
+    "area": "Ennerdale South and Broad Road",
+    "address": "Fifth Avenue",
+    "phone": null,
+    "latitude": -26.41915,
+    "longitude": 27.8624,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "K&K Plumbing, Electrical and Hardware",
+    "category": "Hardware and home",
+    "area": "Olympus Road and the star streets",
+    "address": "9 Aries Street",
+    "phone": "068 155 6369",
+    "latitude": -26.41244,
+    "longitude": 27.84193,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "14:00"
+        ]
+      ],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Normans Paint and Hardware",
+    "category": "Hardware and home",
+    "area": "Mid-Ennerdale avenues",
+    "address": "75 Sixth Avenue",
+    "phone": "011 211 1524",
+    "latitude": -26.41794,
+    "longitude": 27.83525,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "13:00"
+        ]
+      ],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Roof Tile Specialists",
+    "category": "Hardware and home",
+    "area": "Mid-Ennerdale avenues",
+    "address": "274 First Avenue",
+    "phone": "083 543 8909",
+    "latitude": -26.41243,
+    "longitude": 27.85084,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "16:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "12:30"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "16:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "12:30"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "14:00"
+        ]
+      ],
+      "sat": [],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "BJ Gas Solutions",
+    "category": "Hardware and home",
+    "area": "Extensions 8 and 9",
+    "address": "21 Valhala Street",
+    "phone": "083 563 1793",
+    "latitude": -26.41243,
+    "longitude": 27.82938,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "13:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Engen Ennerdale",
+    "category": "Cars and fuel",
+    "area": "Percy Street and Second Avenue",
+    "address": "149 Second Avenue",
+    "phone": "011 855 0290",
+    "latitude": -26.41429,
+    "longitude": 27.84074,
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "KnK Spares",
+    "category": "Cars and fuel",
+    "area": "Percy Street and Second Avenue",
+    "address": "Corner of Percy Street",
+    "phone": "081 263 8863",
+    "latitude": -26.41448,
+    "longitude": 27.84068,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "13:30"
+        ]
+      ],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "J & L Auto Workx",
+    "category": "Cars and fuel",
+    "area": "Percy Street and Second Avenue",
+    "address": "445 Second Avenue",
+    "phone": "083 732 0757",
+    "latitude": -26.41429,
+    "longitude": 27.84187,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Scott's Spares",
+    "category": "Cars and fuel",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "100 Town Road",
+    "phone": "011 855 3712",
+    "latitude": -26.41071,
+    "longitude": 27.83367,
+    "hours": {
+      "mon": [
+        [
+          "09:30",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:30",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:30",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:30",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:30",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:30",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:30",
+          "14:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Fondo Spares",
+    "category": "Cars and fuel",
+    "area": "Olympus Road and the star streets",
+    "address": "13 Capricorn Street",
+    "phone": "061 868 9577",
+    "latitude": -26.40978,
+    "longitude": 27.84166,
+    "hours": {
+      "mon": [
+        [
+          "07:30",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:30",
+          "17:00"
+        ]
+      ],
+      "wed": [],
+      "thu": [],
+      "fri": [
+        [
+          "07:30",
+          "16:00"
+        ]
+      ],
+      "sat": [],
+      "sun": []
+    },
+    "confirmed": false
+  },
+  {
+    "name": "German Toys Auto Repairs",
+    "category": "Cars and fuel",
+    "area": "Ennerdale South and Broad Road",
+    "address": "Campbell Road",
+    "phone": "078 205 8725",
+    "latitude": -26.43415,
+    "longitude": 27.87657,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:30",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "confirmed": false
+  },
+  {
+    "name": "Debonairs Pizza",
+    "category": "Food",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Shop 45, Metropolitan Centre",
+    "phone": "011 211 0708",
+    "latitude": -26.40587,
+    "longitude": 27.83096,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "Cashbuild Ennerdale",
+    "category": "Hardware and home",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Marais Close",
+    "phone": "011 211 2618",
+    "latitude": -26.40615,
+    "longitude": 27.83209,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "PEP Ennerdale",
+    "category": "Clothing",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Shop 9, Metropolitan Centre",
+    "phone": "011 855 1533",
+    "latitude": -26.40593,
+    "longitude": 27.83094,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "Ackermans",
+    "category": "Clothing",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Shop 8C, Metropolitan Centre",
+    "phone": "010 230 0353",
+    "latitude": -26.40542,
+    "longitude": 27.83124,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "Jet",
+    "category": "Clothing",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Shop 3, 16 Marais Close",
+    "phone": null,
+    "latitude": -26.40501,
+    "longitude": 27.83094,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "Capitec Bank",
+    "category": "Banking",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Shop 16, 5454 Marais Close",
+    "phone": null,
+    "latitude": -26.40556,
+    "longitude": 27.83207,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "TOPS at SPAR Ennerdale",
+    "category": "Groceries",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "Town Road",
+    "phone": "011 855 0712",
+    "latitude": -26.41418,
+    "longitude": 27.83522,
+    "hours": null,
+    "confirmed": false
+  },
+  {
+    "name": "Scott's BP Service Station",
+    "category": "Cars and fuel",
+    "area": "Town Road and Metropolitan Centre",
+    "address": "3 Town Road",
+    "phone": "011 855 2443",
+    "latitude": -26.41062,
+    "longitude": 27.83355,
+    "hours": null,
+    "confirmed": false
+  }
+]
